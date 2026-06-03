@@ -43,7 +43,7 @@ git checkout refactor  # version 2 (nettoyée)
 pytest                 # 24 tests verts dans les deux cas
 ```
 
-## Mémo pour l'oral (les 8 règles)
+## Les 8 règles
 
 1. **Statut** : `OPEN` = on calcule ; `VALIDATED` = figé, on ne recalcule plus ;
    `LOCKED` = on lève une erreur si on touche au panier.
@@ -55,7 +55,7 @@ pytest                 # 24 tests verts dans les deux cas
 7. **Gel** : si la remise dépasse **25 %**, le panier passe tout seul en `VALIDATED`.
 8. **Historique** : chaque règle évaluée laisse une ligne (nom, condition, effet, résultat) dans l'ordre où elle a été exécutée.
 
-## Ordre de calcul (à savoir expliquer)
+## Ordre de calcul
 
 Règle 4 (gratuité) **d'abord**, ensuite les pourcentages (règles 2 + 3) sur la
 base hors CLEARANCE et hors article offert, puis le plafond (règle 6), puis le
